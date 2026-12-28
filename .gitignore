@@ -1,0 +1,14 @@
+.deps/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+models/
+data/*.txt
+!data/LICENSE-FreeSolv.txt
+data/esol.csv
+results/*/bundle.joblib
+
+results/esol-seed42/
+results/freesolv-repeated/seed*/bundle.joblib

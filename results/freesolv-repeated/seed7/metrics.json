@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "dataset": "freesolv",
+  "source_sha256": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+  "seed": 7,
+  "alpha": 0.1,
+  "strength": 2.0,
+  "abstain_quantile": 0.2,
+  "ingestion": {
+    "input_rows": 642,
+    "invalid": 38,
+    "duplicates": 0
+  },
+  "splits": {
+    "calibration": {
+      "molecules": 91,
+      "scaffolds": 21
+    },
+    "test": {
+      "molecules": 91,
+      "scaffolds": 21
+    },
+    "train": {
+      "molecules": 331,
+      "scaffolds": 69
+    },
+    "validation": {
+      "molecules": 91,
+      "scaffolds": 19
+    }
+  },
+  "validation_models": {
+    "training_mean": {
+      "mae": 3.631410975731217,
+      "rmse": 4.939326709417037
+    },
+    "published_reference": {
+      "mae": 1.1657142857142857,
+      "rmse": 1.7731768225295648
+    },
+    "ridge": {
+      "mae": 1.3262542935668502,
+      "rmse": 1.7856003987631288
+    },
+    "random_forest": {
+      "mae": 1.2484105441681337,
+      "rmse": 2.2216647279785056
+    }
+  },
+  "test_models": {
+    "training_mean": {
+      "mae": 1.9723797350685564,
+      "rmse": 2.6993271126341867
+    },
+    "published_reference": {
+      "mae": 1.050989010989011,
+      "rmse": 1.2566255179279515
+    },
+    "ridge": {
+      "mae": 1.1009955513552612,
+      "rmse": 1.2860184411854736
+    },
+    "random_forest": {
+      "mae": 1.325288505963283,
+      "rmse": 1.983064494982292
+    }
+  },
+  "selected_model": "ridge",
+  "similarity_threshold": 0.3076923191547394,
+  "accepted_fraction": 0.7912087912087912,
+  "calibration_quantiles": {
+    "global": 2.0856913997976356,
+    "adaptive": 0.9460560804759357,
+    "group_max": 1.7200972197020779
+  },
+  "test_intervals": {
+    "global": {
+      "all": {
+        "n": 91,
+        "groups": 21,
+        "mae": 1.1009955513552612,
+        "rmse": 1.2860184411854736,
+        "coverage": 0.945054945054945,
+        "macro_scaffold_coverage": 0.9601731601731602,
+        "all_members_scaffold_coverage": 0.8571428571428571,
+        "mean_width": 4.171382799595271
+      },
+      "accepted": {
+        "n": 72,
+        "groups": 16,
+        "mae": 1.147108918475104,
+        "rmse": 1.337983955519558,
+        "coverage": 0.9305555555555556,
+        "macro_scaffold_coverage": 0.9477272727272728,
+        "all_members_scaffold_coverage": 0.8125,
+        "mean_width": 4.171382799595271
+      },
+      "abstained": {
+        "n": 19,
+        "groups": 8,
+        "mae": 0.926250160164278,
+        "rmse": 1.0663581784671214,
+        "coverage": 1.0,
+        "macro_scaffold_coverage": 1.0,
+        "all_members_scaffold_coverage": 1.0,
+        "mean_width": 4.171382799595272
+      }
+    },
+    "adaptive": {
+      "all": {
+        "n": 91,
+        "groups": 21,
+        "mae": 1.1009955513552612,
+        "rmse": 1.2860184411854736,
+        "coverage": 0.9010989010989011,
+        "macro_scaffold_coverage": 0.9162578162578163,
+        "all_members_scaffold_coverage": 0.7619047619047619,
+        "mean_width": 3.9025207034937894
+      },
+      "accepted": {
+        "n": 72,
+        "groups": 16,
+        "mae": 1.147108918475104,
+        "rmse": 1.337983955519558,
+        "coverage": 0.875,
+        "macro_scaffold_coverage": 0.8900883838383838,
+        "all_members_scaffold_coverage": 0.6875,
+        "mean_width": 3.6631575486785417
+      },
+      "abstained": {
+        "n": 19,
+        "groups": 8,
+        "mae": 0.926250160164278,
+        "rmse": 1.0663581784671214,
+        "coverage": 1.0,
+        "macro_scaffold_coverage": 1.0,
+        "all_members_scaffold_coverage": 1.0,
+        "mean_width": 4.809581079635781
+      }
+    },
+    "group_max": {
+      "all": {
+        "n": 91,
+        "groups": 21,
+        "mae": 1.1009955513552612,
+        "rmse": 1.2860184411854736,
+        "coverage": 0.978021978021978,
+        "macro_scaffold_coverage": 0.9851851851851853,
+        "all_members_scaffold_coverage": 0.9047619047619048,
+        "mean_width": 7.095472615674618
+      },
+      "accepted": {
+        "n": 72,
+        "groups": 16,
+        "mae": 1.147108918475104,
+        "rmse": 1.337983955519558,
+        "coverage": 0.9722222222222222,
+        "macro_scaffold_coverage": 0.9805555555555556,
+        "all_members_scaffold_coverage": 0.875,
+        "mean_width": 6.6602680801362
+      },
+      "abstained": {
+        "n": 19,
+        "groups": 8,
+        "mae": 0.926250160164278,
+        "rmse": 1.0663581784671214,
+        "coverage": 1.0,
+        "macro_scaffold_coverage": 1.0,
+        "all_members_scaffold_coverage": 1.0,
+        "mean_width": 8.74466875034652
+      }
+    }
+  },
+  "comparison_note": "Published reference uses externally derived model; not trained on this project split.",
+  "versions": {
+    "python": "3.12.16",
+    "rdkit": "2026.09.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "moltriage": "0.1.0"
+  },
+  "duration_seconds": 1.297,
+  "bundle_sha256": "10f401ab920dc5ec8944c53a51c73fc820d242d9e1e6267f2ad9bfaf76290685"
+}

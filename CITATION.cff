@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite MolTriage and the original molecular dataset."
+title: "MolTriage: scaffold-aware molecular prediction and uncertainty audit"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "MolTriage contributors"
+references:
+  - type: article
+    title: "FreeSolv: a database of experimental and calculated hydration free energies, with input files"
+    doi: "10.1007/s10822-014-9747-x"
+    authors:
+      - family-names: Mobley
+        given-names: David L.
+      - family-names: Guthrie
+        given-names: J. Peter
+    year: 2014
